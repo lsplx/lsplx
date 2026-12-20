@@ -26,7 +26,7 @@ I am always open to discussions and collaborations. Please feel free to reach ou
 
 <span class='anchor' id='news'></span>
 # 🔥News
-- <span style="color:#b94a48;">[2026.10]</span> Our preprint [Agent-Canary-Mas: End-to-End Evaluation of Protocol Risk in Long-Horizon Multi-Agent Systems](https://arxiv.org/abs/2610.15529) is available on arXiv.
+- <span style="color:#b94a48;">[2026.12]</span> 🎉🎉 Our paper [How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems](https://arxiv.org/abs/2610.15529) has been accepted to **USENIX Security 2027**!
 - <span style="color:#b94a48;">[2026.04]</span> 🎉🎉 Two papers were accepted by accepted the **ACL 2026**!
 - <span style="color:#b94a48;">[2025.08]</span> 🎉🎉 Two papers were accepted by accepted the **EMNLP 2025**!
 - <span style="color:#b94a48;">[2025.04]</span> 🎉🎉 One paper was accepted by the **ACL 2025**!
@@ -40,7 +40,7 @@ I am always open to discussions and collaborations. Please feel free to reach ou
 
 <span class='anchor' id='publications'></span>
 # 📝 Publications
-- Xiuming Liu, Le Gai, `Zhiyuan Chang` (corresponding author), Peiyang Li, Bin Zhu, Shuo Wang, Chao Feng. **Agent-Canary-Mas: End-to-End Evaluation of Protocol Risk in Long-Horizon Multi-Agent Systems**. arXiv preprint, 2026.
+- Xiuming Liu, Le Gai, `Zhiyuan Chang` (corresponding author), Peiyang Li, Bin Zhu, Shuo Wang, Chao Feng. **How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems**. To appear in the proceedings of the 36th USENIX Security Symposium (USENIX Security 2027).
 [[arXiv]](https://arxiv.org/abs/2610.15529) [[PDF]](https://arxiv.org/pdf/2610.15529)
 
 - `Zhiyuan Chang`, Mingyang Li, Yuekai Huang, Ziyou Jiang, Xiaojun Jia, Qian Xiong, Junjie Wang, Zhaoyang Li, Qing Wang. **Know Thy Enemy: Securing LLMs Against Prompt Injection via Diverse
