@@ -40,7 +40,7 @@ I am always open to discussions and collaborations. Please feel free to reach ou
 
 <span class='anchor' id='publications'></span>
 # 📝 Publications
-- Xiuming Liu, Le Gai, `Zhiyuan Chang` (corresponding author), Peiyang Li, Bin Zhu, Shuo Wang, Chao Feng. **How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems**. To appear in the proceedings of the 36th USENIX Security Symposium (USENIX Security 2027).
+- Xiuming Liu, Le Gai, `Zhiyuan Chang` (corresponding author), Peiyang Li, Bin Zhu, Shuo Wang, Chao Feng. **How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems**. To appear in the proceedings of the 36th USENIX Security Symposium (USENIX Security 2027). (<span style="color:red; font-weight:bold;">CCF-A</span>)
 [[arXiv]](https://arxiv.org/abs/2610.15529) [[PDF]](https://arxiv.org/pdf/2610.15529)
 
 - `Zhiyuan Chang`, Mingyang Li, Yuekai Huang, Ziyou Jiang, Xiaojun Jia, Qian Xiong, Junjie Wang, Zhaoyang Li, Qing Wang. **Know Thy Enemy: Securing LLMs Against Prompt Injection via Diverse
