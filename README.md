@@ -3,6 +3,8 @@
 AcadHomepage
 </h1>
 
+我们的论文 [How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems](https://arxiv.org/abs/2610.15529) 已获 **USENIX Security 2027（CCF-A）** 录用。[常志远的学术主页](https://lsplx.github.io/lsplx/#news)
+
 <div align="center">
 
 [![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
